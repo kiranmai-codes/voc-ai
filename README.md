@@ -24,7 +24,11 @@ Voice of Customer AI takes raw customer feedback (CSV or pasted text) and runs i
 
 ## Screenshots
 
-> *Add screenshots here.*
+<img width="1710" height="991" alt="Screenshot 2026-06-16 at 3 23 52 PM" src="https://github.com/user-attachments/assets/f217575c-c5ff-4c75-a134-65c7b79317ff" />
+<img width="1710" height="991" alt="Screenshot 2026-06-16 at 3 24 28 PM" src="https://github.com/user-attachments/assets/e19d606d-6bac-4836-8671-1f518ed246bb" />
+<img width="1710" height="991" alt="Screenshot 2026-06-16 at 3 24 38 PM" src="https://github.com/user-attachments/assets/a2db1313-ee10-4a13-8b1b-0e652258c482" />
+<img width="1710" height="991" alt="Screenshot 2026-06-16 at 3 24 46 PM" src="https://github.com/user-attachments/assets/81523747-f2a7-4d12-ab03-a574bfa3bce1" />
+<img width="1710" height="991" alt="Screenshot 2026-06-16 at 3 24 55 PM" src="https://github.com/user-attachments/assets/d7871437-30c3-42b2-8a2d-0c525f78fc9b" />
 
 ---
 
